@@ -1,0 +1,14 @@
+services:
+ api:
+   build: .
+   environment:
+     DATABASE_URL: "sqlite:////app/data/approval_service.db"
+     LOG_LEVEL: "INFO"
+     LOG_FILE: "/app/data/service.log"
+   ports:
+     - "8000:8000"
+   volumes:
+     - ./approval_service_data/:/app/data
+
+volumes:
+ approval_service_data:

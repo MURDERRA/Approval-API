@@ -1,0 +1,55 @@
+{"asctime": "2026-07-03 23:24:37", "levelname": "INFO", "name": "approval-service", "message": "File logging enabled: /app/data/service.log"}
+{"asctime": "2026-07-03 23:24:37", "levelname": "INFO", "name": "approval-service", "message": "Log level: INFO"}
+{"asctime": "2026-07-03 23:24:37", "levelname": "INFO", "name": "approval-service", "message": "Config file found: /app/migrations/../config.yaml"}
+{"asctime": "2026-07-03 23:24:37", "levelname": "INFO", "name": "approval-service", "message": "Config loaded successfully"}
+{"asctime": "2026-07-03 23:24:37", "levelname": "INFO", "name": "approval-service", "message": "Config initialized: db=sqlite, log_level=INFO"}
+{"asctime": "2026-07-03 23:24:39", "levelname": "INFO", "name": "approval-service", "message": "File logging enabled: /app/data/service.log"}
+{"asctime": "2026-07-03 23:24:39", "levelname": "INFO", "name": "approval-service", "message": "Log level: INFO"}
+{"asctime": "2026-07-03 23:24:40", "levelname": "INFO", "name": "approval-service", "message": "Config file found: /app/config.yaml"}
+{"asctime": "2026-07-03 23:24:40", "levelname": "INFO", "name": "approval-service", "message": "Config loaded successfully"}
+{"asctime": "2026-07-03 23:24:40", "levelname": "INFO", "name": "approval-service", "message": "Config initialized: db=sqlite, log_level=INFO"}
+{"asctime": "2026-07-03 23:24:40", "levelname": "INFO", "name": "approval-service", "message": "Approval Service started succussfully"}
+{"asctime": "2026-07-03 23:34:12", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "usr_1", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:34:12", "levelname": "INFO", "name": "approval-service", "message": "list_requests", "workspace_id": "ws_1", "total": 0, "limit": 20, "offset": 0}
+{"asctime": "2026-07-03 23:34:36", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "usr_1", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:34:36", "levelname": "INFO", "name": "approval-service", "message": "create_request_start", "workspace_id": "ws_1", "user_id": "usr_1", "source_type": "publication", "source_id": "string"}
+{"asctime": "2026-07-03 23:34:36", "levelname": "INFO", "name": "approval-service", "message": "service.create_request", "workspace_id": "ws_1", "actor": "usr_1"}
+{"asctime": "2026-07-03 23:34:36", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.requested", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:34:36", "levelname": "INFO", "name": "approval-service", "message": "create_request_complete", "request_id": "0b68c665-2f3c-422c-9fd2-8ebde6858b17"}
+{"asctime": "2026-07-03 23:35:10", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "usr_1", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:35:10", "levelname": "INFO", "name": "approval-service", "message": "list_requests", "workspace_id": "ws_1", "total": 1, "limit": 20, "offset": 0}
+{"asctime": "2026-07-03 23:35:57", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "usr_1", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:35:57", "levelname": "INFO", "name": "approval-service", "message": "approve_request_start", "workspace_id": "ws_1", "request_id": "0b68c665-2f3c-422c-9fd2-8ebde6858b17", "user_id": "usr_1"}
+{"asctime": "2026-07-03 23:35:57", "levelname": "WARNING", "name": "approval-service", "message": "request_failed", "path": "/api/v1/workspaces/ws_1/approval-requests/0b68c665-2f3c-422c-9fd2-8ebde6858b17/approve", "method": "POST", "status_code": 403}
+{"asctime": "2026-07-03 23:36:07", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:36:07", "levelname": "INFO", "name": "approval-service", "message": "approve_request_start", "workspace_id": "ws_1", "request_id": "0b68c665-2f3c-422c-9fd2-8ebde6858b17", "user_id": "string"}
+{"asctime": "2026-07-03 23:36:07", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.approved", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:36:07", "levelname": "INFO", "name": "approval-service", "message": "approve_request_complete", "workspace_id": "ws_1", "request_id": "0b68c665-2f3c-422c-9fd2-8ebde6858b17"}
+{"asctime": "2026-07-03 23:36:49", "levelname": "WARNING", "name": "approval-service", "message": "missing_auth_headers", "x_workspace_id": "ws_1", "x_user_id": null, "x_actions": "approval:read,approval:create,approval:decide,approval:cancel"}
+{"asctime": "2026-07-03 23:36:49", "levelname": "WARNING", "name": "approval-service", "message": "request_failed", "path": "/api/v1/workspaces/ws_1/approval-requests/0b68c665-2f3c-422c-9fd2-8ebde6858b17/reject", "method": "POST", "status_code": 401}
+{"asctime": "2026-07-03 23:37:04", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:37:04", "levelname": "INFO", "name": "approval-service", "message": "reject_request_start", "workspace_id": "ws_1", "request_id": "0b68c665-2f3c-422c-9fd2-8ebde6858b17", "user_id": "string"}
+{"asctime": "2026-07-03 23:37:04", "levelname": "WARNING", "name": "approval-service", "message": "request_failed", "path": "/api/v1/workspaces/ws_1/approval-requests/0b68c665-2f3c-422c-9fd2-8ebde6858b17/reject", "method": "POST", "status_code": 409}
+{"asctime": "2026-07-03 23:37:18", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:37:18", "levelname": "INFO", "name": "approval-service", "message": "create_request_start", "workspace_id": "ws_1", "user_id": "string", "source_type": "publication", "source_id": "acnascn"}
+{"asctime": "2026-07-03 23:37:18", "levelname": "INFO", "name": "approval-service", "message": "service.create_request", "workspace_id": "ws_1", "actor": "string"}
+{"asctime": "2026-07-03 23:37:18", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.requested", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:37:18", "levelname": "INFO", "name": "approval-service", "message": "create_request_complete", "request_id": "50c7bf73-675f-4f17-ba4b-8bd6c1add8ad"}
+{"asctime": "2026-07-03 23:37:32", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:37:32", "levelname": "INFO", "name": "approval-service", "message": "list_requests", "workspace_id": "ws_1", "total": 2, "limit": 20, "offset": 0}
+{"asctime": "2026-07-03 23:38:04", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:38:04", "levelname": "INFO", "name": "approval-service", "message": "reject_request_start", "workspace_id": "ws_1", "request_id": "50c7bf73-675f-4f17-ba4b-8bd6c1add8ad", "user_id": "string"}
+{"asctime": "2026-07-03 23:38:04", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.rejected", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:38:04", "levelname": "INFO", "name": "approval-service", "message": "reject_request_complete", "workspace_id": "ws_1", "request_id": "50c7bf73-675f-4f17-ba4b-8bd6c1add8ad"}
+{"asctime": "2026-07-03 23:38:23", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:38:23", "levelname": "INFO", "name": "approval-service", "message": "cancel_request_start", "workspace_id": "ws_1", "request_id": "50c7bf73-675f-4f17-ba4b-8bd6c1add8ad", "user_id": "string"}
+{"asctime": "2026-07-03 23:38:23", "levelname": "WARNING", "name": "approval-service", "message": "request_failed", "path": "/api/v1/workspaces/ws_1/approval-requests/50c7bf73-675f-4f17-ba4b-8bd6c1add8ad/cancel", "method": "POST", "status_code": 409}
+{"asctime": "2026-07-03 23:38:38", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:38:38", "levelname": "INFO", "name": "approval-service", "message": "create_request_start", "workspace_id": "ws_1", "user_id": "string", "source_type": "publication", "source_id": "asdasdasdasfsdfsa"}
+{"asctime": "2026-07-03 23:38:38", "levelname": "INFO", "name": "approval-service", "message": "service.create_request", "workspace_id": "ws_1", "actor": "string"}
+{"asctime": "2026-07-03 23:38:38", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.requested", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:38:38", "levelname": "INFO", "name": "approval-service", "message": "create_request_complete", "request_id": "b65dfd84-0f26-4876-a2ba-2be4e6980922"}
+{"asctime": "2026-07-03 23:38:49", "levelname": "INFO", "name": "approval-service", "message": "principal_created", "workspace_id": "ws_1", "user_id": "string", "actions": ["approval:cancel", "approval:decide", "approval:create", "approval:read"]}
+{"asctime": "2026-07-03 23:38:49", "levelname": "INFO", "name": "approval-service", "message": "cancel_request_start", "workspace_id": "ws_1", "request_id": "b65dfd84-0f26-4876-a2ba-2be4e6980922", "user_id": "string"}
+{"asctime": "2026-07-03 23:38:49", "levelname": "INFO", "name": "approval-service", "message": "event_emitted", "event_type": "approval.cancelled", "workspace_id": "ws_1"}
+{"asctime": "2026-07-03 23:38:49", "levelname": "INFO", "name": "approval-service", "message": "cancel_request_complete", "workspace_id": "ws_1", "request_id": "b65dfd84-0f26-4876-a2ba-2be4e6980922"}
